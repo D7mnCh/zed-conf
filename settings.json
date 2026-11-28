@@ -217,7 +217,7 @@
     "font_weight": 400.0,
     "font_family": "Maple Mono"
   },
-  "diff_view_style": "split",
+  "diff_view_style": "unified",
   "git_panel": {
     "starts_open": false,
     "group_by": "staging",
@@ -275,6 +275,7 @@
     "git_status": true
   },
   "title_bar": {
+    "show": "never",
     "open_menus_on_hover": false,
     "button_layout": "platform_default",
     "show_user_picture": true,
