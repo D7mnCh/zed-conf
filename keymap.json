@@ -10,15 +10,15 @@
 // if there's conflicts in bindings, the more general context wins
 
 [
-    // doesn't work
-    {
-        "context": "Editor && (vim_mode == normal || vim_mode == visual) && showing_code_actions",
-        "bindings": {
-            "ctrl-j": "editor::ConfirmCodeAction"
-        }
-    },
+  // doesn't work
+  {
+    "context": "Editor && (vim_mode == normal || vim_mode == visual) && showing_code_actions",
+    "bindings": {
+      "ctrl-j": "editor::ConfirmCodeAction"
+    }
+  },
 
-    {
+  {
     "context": "Editor && (vim_mode == normal || vim_mode == visual)",
     "bindings": {
       "alt-j": "editor::MoveLineDown",
@@ -90,10 +90,10 @@
   {
     "context": "VimControl && !menu",
     "bindings": {
-        "g k": "vim::Up",
-        "g j": "vim::Down",
-        "j": ["vim::Down", { "display_lines": true }],
-        "k": ["vim::Up", { "display_lines": true }],
+      "g k": "vim::Up",
+      "g j": "vim::Down",
+      "j": ["vim::Down", { "display_lines": true }],
+      "k": ["vim::Up", { "display_lines": true }],
     }
   },
 
@@ -156,6 +156,18 @@
         "terminal::SendKeystroke",
         "ctrl-n"
       ]
+    }
+  },
+  {
+    "context": "Editor && (vim_mode == normal || vim_mode == visual) && showing_code_actions",
+    "bindings": {
+      "ctrl-j": "editor::ConfirmCodeAction"
+    }
+  },
+  {
+    "context": "Editor && renaming",
+    "bindings": {
+      "ctrl-j": "editor::ConfirmRename"
     }
   },
 
@@ -256,6 +268,18 @@
     "context": "vim_mode == insert",
     "unbind": {
       "ctrl-t": "vim::Indent"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "escape": "terminal::ToggleViMode"
+    }
+  },
+  {
+    "context": "Terminal",
+    "unbind": {
+      "ctrl-shift-space": "terminal::ToggleViMode"
     }
   }
 ]
